@@ -1,0 +1,116 @@
+:root {
+    --color-principal: #8e44ad;
+}
+
+body {
+    font-family: 'Segoe UI';
+    margin: 0;
+    background: #f4f0ff;
+    transition: 0.3s;
+}
+
+.dark {
+    background: #1e1e2f;
+    color: white;
+}
+
+header {
+    background: var(--color-principal);
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: linear-gradient(135deg, #8e44ad, #c39bd3, #f5b7b1);
+    background-size: 300% 300%;
+    animation: fondoAnimado 6s infinite alternate;
+    color: white;
+}
+
+.panel {
+    text-align: center;
+    padding: 20px;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+    width: 200px;
+}
+
+button {
+    background: var(--color-principal);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #7b3fe4;
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.badge {
+    background: gold;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.mensaje {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--color-principal);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    display: none;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+    background: white;
+    margin: 10% auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.cerrar {
+    float: right;
+    cursor: pointer;
+}
+
+@keyframes fondoAnimado {
+    0% { background-position: left; }
+    100% { background-position: right; }
+}
+
+@media (max-width: 600px) {
+    input, select {
+        width: 90%;
+    }
+}
